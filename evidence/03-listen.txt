@@ -1,0 +1,14 @@
+$ echo '--- app (lab1-app-1)'; nsrun lab1-app-1 ss -tln; echo '--- db'; nsrun db ss -tln; echo '--- proxy'; nsrun proxy ss -tln
+--- app (lab1-app-1)
+State  Recv-Q Send-Q Local Address:Port  Peer Address:Port
+LISTEN 1      2048         0.0.0.0:8000       0.0.0.0:*
+LISTEN 0      4096      127.0.0.11:41781      0.0.0.0:*
+--- db
+State  Recv-Q Send-Q Local Address:Port  Peer Address:Port
+LISTEN 0      4096      127.0.0.11:37485      0.0.0.0:*
+LISTEN 0      511          0.0.0.0:6379       0.0.0.0:*
+LISTEN 0      511             [::]:6379          [::]:*
+--- proxy
+State  Recv-Q Send-Q Local Address:Port  Peer Address:Port
+LISTEN 0      511          0.0.0.0:80         0.0.0.0:*
+LISTEN 0      4096      127.0.0.11:46679      0.0.0.0:*

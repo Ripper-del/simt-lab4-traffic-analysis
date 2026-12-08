@@ -1,0 +1,20 @@
+$ capinfos -c -u normal.pcap
+Number of packets:   28
+Capture duration:    0.138584 seconds
+Earliest packet time: 2026-12-08 10:34:47.034886
+Latest packet time:   2026-12-08 10:34:47.173470
+$ capinfos -c -u database.pcap
+Number of packets:   26
+Capture duration:    0.968909 seconds
+Earliest packet time: 2026-12-08 10:34:49.848235
+Latest packet time:   2026-12-08 10:34:50.817144
+$ capinfos -c -u failure.pcap
+Number of packets:   16
+Capture duration:    0.003618 seconds
+Earliest packet time: 2026-12-08 10:34:55.703020
+Latest packet time:   2026-12-08 10:34:55.706638
+$ capinfos -c -u recovered.pcap
+Number of packets:   26
+Capture duration:    0.022670 seconds
+Earliest packet time: 2026-12-08 10:35:00.759405
+Latest packet time:   2026-12-08 10:35:00.782075

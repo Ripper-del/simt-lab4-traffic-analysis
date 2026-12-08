@@ -1,0 +1,7 @@
+$ sw_vers | head -2; docker version --format 'Docker Engine {{.Server.Version}}'; docker compose version; docker run --rm nicolaka/netshoot@sha256:b09d9b21381f47a79b3cbcb30da25266dc17186ea00ae65e99fdc51396f48e70 sh -c 'tshark --version | head -1; tcpdump --version 2>&1 | head -1'
+ProductName:		macOS
+ProductVersion:		27.2.1
+Docker Engine 28.5.2
+Docker Compose version v2.40.3-desktop.1
+TShark (Wireshark) 4.6.6 (Git commit 3a22c3ef473d).
+tcpdump version 4.99.6

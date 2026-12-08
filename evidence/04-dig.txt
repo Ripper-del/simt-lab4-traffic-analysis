@@ -1,0 +1,20 @@
+$ nsrun proxy dig @127.0.0.11 app
+
+; <<>> DiG 9.20.23 <<>> @127.0.0.11 app
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 41405
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;app.				IN	A
+
+;; ANSWER SECTION:
+app.			600	IN	A	172.28.1.2
+
+;; Query time: 1 msec
+;; SERVER: 127.0.0.11#53(127.0.0.11) (UDP)
+;; WHEN: Tue Dec 08 10:34:47 UTC 2026
+;; MSG SIZE  rcvd: 40
+

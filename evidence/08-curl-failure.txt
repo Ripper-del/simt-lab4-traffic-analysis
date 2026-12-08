@@ -1,0 +1,16 @@
+$ date -u +%H:%M:%S; curl -i -s http://127.0.0.1:8080/
+10:34:55
+HTTP/1.1 502 Bad Gateway
+Server: nginx/1.27.5
+Date: Tue, 08 Dec 2026 10:34:55 GMT
+Content-Type: text/html
+Content-Length: 157
+Connection: keep-alive
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.27.5</center>
+</body>
+</html>

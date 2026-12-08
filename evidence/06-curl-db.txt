@@ -1,0 +1,12 @@
+$ date -u +%H:%M:%S; curl -i -s http://127.0.0.1:8080/; echo; docker exec db redis-cli GET lab:hits
+10:34:50
+HTTP/1.1 200 OK
+Server: nginx/1.27.5
+Date: Tue, 08 Dec 2026 10:34:50 GMT
+Content-Type: application/json
+Content-Length: 39
+Connection: keep-alive
+
+{"hits":284,"instance":"d5b4ae5d2b71"}
+
+284

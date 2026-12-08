@@ -1,0 +1,11 @@
+--- nginx.conf (було)
++++ nginx.conf (стало, помилка)
+@@ -6,7 +6,7 @@
+ 
+     location / {
+         # змінна змушує nginx резолвити ім'я на кожен запит
+-        set $upstream http://app:8000;
++        set $upstream http://app:8080;
+         proxy_pass $upstream;
+         proxy_set_header Host $host;
+     }

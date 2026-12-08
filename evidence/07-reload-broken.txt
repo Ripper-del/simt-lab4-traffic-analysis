@@ -1,0 +1,5 @@
+$ docker exec proxy nginx -t; docker exec proxy nginx -s reload; docker exec proxy grep -n 'set $upstream' /etc/nginx/conf.d/default.conf
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+2026/12/08 10:34:52 [notice] 36#36: signal process started
+9:        set $upstream http://app:8080;

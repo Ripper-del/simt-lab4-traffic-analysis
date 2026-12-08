@@ -1,0 +1,14 @@
+$ ls -l pcap; cat logs/tcpdump-*.txt
+
+2465 database.pcap
+1842 failure.pcap
+3108 normal.pcap
+2896 recovered.pcap
+46 packets received by filter
+0 packets dropped by kernel
+20 packets received by filter
+0 packets dropped by kernel
+34 packets received by filter
+0 packets dropped by kernel
+30 packets received by filter
+0 packets dropped by kernel
